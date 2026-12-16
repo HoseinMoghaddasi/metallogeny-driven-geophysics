@@ -38,7 +38,9 @@ However, our 3D resistivity model and the gold assays told a very different stor
 - **0–34 m (Conductive Altered Host):** 3D resistivity was low (77–114 Ω·m). All gold mineralization in the hole occurred strictly inside this conductive upper zone, including 1.29 g/t Au near 21 m and a 3 m polymetallic veinlet zone peaking at 4.65 g/t Au at 32–35 m.
 - **52–100 m (Resistive Barren Wall):** Below the contact, 3D resistivity jumped sharply above 450 Ω·m, reaching 457–798 Ω·m. Across 55 consecutive meters, gold assays stayed completely barren (0.005 g/t Au). Yet 3D IP never dropped—it stayed flat between 29.5 and 34.2 ms all the way to 100 m.
 
-*(Figure 1: Re-inverted 3D resistivity and IP model along DH-01 compared with gold assays. The >30 ms IP halo covers 55 m of completely barren rock (0.005 g/t Au), while 3D resistivity clearly separates the conductive altered host (77–114 Ω·m) from the resistive barren wall. — View figures on the [LinkedIn article](https://www.linkedin.com/pulse/beyond-30-ms-red-blob-why-high-ip-alone-often-leads-hosein-moghaddasi-g3wje/).)*
+![3D inversion ground-truthing section along inclined drillhole DH-01 comparing 3D resistivity and 22-30 ms IP contours against gold assays across the 45 m microdiorite contact, showing 77-114 ohm-m conductive clay-altered host (0-34 m) versus 457-798 ohm-m barren resistive microdiorite (52-100 m)](Figure1_3D_Inversion_Ground_Truthing_DH01.png)
+
+*Figure 1: Re-inverted 3D resistivity and IP model along DH-01 compared with gold assays. The >30 ms IP halo covers 55 m of completely barren rock (0.005 g/t Au), while 3D resistivity clearly separates the conductive altered host (77–114 Ω·m) from the resistive barren microdiorite wall (>450 Ω·m).*
 
 ## 2. What the Geological Logs Confirmed
 
@@ -46,13 +48,17 @@ Integrating the core logs with our 3D inversion explained the sharp jump in resi
 
 In the upper conductive zone (0–37 m), the core contained some disseminated, spotted, and fracture-filling pyrite, plus the narrow polymetallic veinlet zone (pyrite, sphalerite, and galena) at 32–35 m. Then, at 37 m, visible sulfide mineralization ended abruptly. From 37 m down to the bottom of the hole, the geologists logged the core strictly as "unmineralized."
 
-*(Figure 2: Anonymized mineralization log for DH-01. After the narrow 32–35 m polymetallic veinlet zone, mineralization ends sharply at 37 m and remains unmineralized to 100 m.)*
+![Anonymized drillhole DH-01 mineralization and sulfide log showing disseminated pyrite and the 32-35 m polymetallic veinlet zone (pyrite, sphalerite, galena) ending abruptly at 37 m with unmineralized rock down to 100 m](Figure2_Mineralization_Log_Summary_DH01.png)
+
+*Figure 2: Anonymized mineralization log for DH-01. After the narrow 32–35 m polymetallic veinlet zone, mineralization ends sharply at 37 m and remains unmineralized to 100 m.*
 
 Just a few meters deeper, at 45 m, the hole crossed a clear lithological contact. The upper clay-altered volcano-sedimentary siltstone and andesite ended, and drilling entered a fresh, unweathered porphyritic microdiorite intrusion.
 
 Within half a model cell of that 45 m contact, the 3D resistivity model picked up the intact intrusion wall (>450 Ω·m). The IP model did not.
 
-*(Figure 3: Anonymized lithology and alteration log for DH-01 showing the sharp contact from clay-altered volcanic/andesite host rock into fresh, unweathered microdiorite at 45 m.)*
+![Anonymized drillhole DH-01 lithology, weathering, and alteration log showing clay-altered volcanic siltstone and andesite host rock above 45 m transitioning sharply into fresh unweathered porphyritic microdiorite intrusion](Figure3_Lithology_Alteration_Log_DH01.png)
+
+*Figure 3: Anonymized lithology and alteration log for DH-01 showing the sharp contact from clay-altered volcanic/andesite host rock into fresh, unweathered microdiorite at 45 m.*
 
 ## 3. Myth #1: "Magnetite Does Not Produce a Strong IP Response"
 
@@ -66,7 +72,9 @@ Real rock physics shows otherwise. In a comprehensive review of induced polariza
 
 Laboratory measurements confirm that more than 1% disseminated magnetite by volume is enough to generate a strong, clear IP anomaly—following a closely comparable chargeability trend to sulfide minerals.
 
-*(Figure 4: Experimental data compiled by Revil et al. (2022) showing that disseminated magnetite generates a strong chargeability response comparable to pyrite, chalcopyrite, galena, and graphite once metallic mineral content exceeds ~1% by volume.)*
+![Petrophysical chargeability versus metallic particle volume fraction curve compiled by Revil et al. demonstrating that disseminated magnetite follows the same IP chargeability trend as pyrite, chalcopyrite, galena, and graphite above roughly 1 percent by volume](Figure_Revil1_Magnetite_vs_Pyrite_IP.png)
+
+*Figure 4: Experimental data compiled by Revil et al. (2022) showing that disseminated magnetite generates a strong chargeability response comparable to pyrite, chalcopyrite, galena, and graphite once metallic mineral content exceeds ~1% by volume.*
 
 Our 3D magnetic inversion along `DH-01` provided independent confirmation:
 
