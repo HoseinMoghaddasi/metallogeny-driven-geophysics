@@ -94,6 +94,20 @@ Because isolating genuine hydrothermal demagnetization involves several interact
 
 Read it here: [Beyond the 30 ms Red Blob: Why High IP Alone Often Leads to Barren Drilling](https://www.linkedin.com/pulse/beyond-30-ms-red-blob-why-high-ip-alone-often-leads-hosein-moghaddasi-g3wje/)
 
+## Technical FAQ
+
+**Why can a strong IP and high-resistivity anomaly still drill completely barren in epithermal gold systems?**  
+Fresh, tight barren intrusions (such as diorite or microdiorite) and weak propylitic rocks with intact primary magnetite can generate the same high resistivity (~250 Ω·m) and elevated IP (~14–15 ms) as mineralized quartz veins and silicified feeders. In our Southeast Asia case study, Hole `DH-02B` tested that exact electrical signature in magnetite-preserved rock (median 7.1 mSI) and returned 0.0 m of ore across 120 m, whereas completely demagnetized Hole `DH-02A` (0.00–0.11 mSI) ~140 m away intersected 16 m of gold ore peaking at 5.34 g/t Au.
+
+**How do hydrothermal fluids cause demagnetization in volcanic and intrusive host rocks?**  
+Hot, acidic, sulfur-rich hydrothermal fluids moving along faults and permeable corridors strip iron from primary igneous magnetite (Fe₃O₄) and irreversibly convert it into non-magnetic or weakly paramagnetic alteration phases—including hydrothermal clays (kaolinite, illite, sericite), pyrite, iron oxides (hematite/goethite), and carbonates—producing a sharp collapse in magnetic susceptibility.
+
+**Does hydrothermal demagnetization targeting only apply to shallow epithermal gold deposits?**  
+No. The same magnetite-destructive behavior extends into porphyry-related and distal polymetallic (Cu–Pb–Zn ± Au) hydrothermal systems. In a concealed Tethyan Metallogenic Belt project under 10–20 m of non-magnetic alluvial cover, processed ground magnetic mapping isolated a buried low-magnetic demagnetization basin where two discovery drillholes intersected bleached, magnetite-destroyed rock hosting malachite, galena, and deeper chalcopyrite stockwork veins.
+
+**Why shouldn't exploration teams simply pick blue magnetic lows on a 2D map and drill them?**  
+Strongly magnetic bodies (fresh intrusions or hornfelsic wall rock) sitting next to narrow alteration corridors create interacting positive and negative magnetic anomalies. Combined with thick alluvial cover, high UAV/airborne flight altitudes, magnetic latitude, and remanence, these effects can produce false lows or mask true alteration. Reliable targeting requires targeted 2D enhancement filters (such as Tilt Angle and Analytic Signal) paired with geologically constrained 3D magnetic inversion (e.g., SimPEG).
+
 ## Key References
 
 - Lowell & Guilbert (1970), *Economic Geology*, 65(4).
@@ -118,5 +132,7 @@ Read it here: [Beyond the 30 ms Red Blob: Why High IP Alone Often Leads to Barre
 
 ## Author & Technical Consulting
 
-**Hosein Moghaddasi** (JK Geoscience Partners) is a Principal Exploration Geophysicist specializing in geologically constrained **3D Geophysical Inversion** (SimPEG), independent geophysical **Data Audits**, and **Metallogeny-Driven Drill-Hole Targeting** for porphyry, IOCG, intrusion-related, and epithermal exploration projects.  
-Connect on LinkedIn: [Hosein Moghaddasi on LinkedIn](https://www.linkedin.com/in/hosein-moghaddasi-6b384655/)
+**Hosein Moghaddasi** (JK Geoscience Partners) is a Principal Exploration Geophysicist with **16 years of operational exploration experience** and a **geology background**, specializing in geologically constrained **3D Geophysical Inversion** (SimPEG), independent **Pre-Drill Data Audits**, and **Metallogeny-Driven Drill-Hole Targeting** for epithermal, porphyry, IOCG, and intrusion-related exploration projects worldwide.
+
+- **Consulting Inquiries (Email):** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
+- **LinkedIn:** [Hosein Moghaddasi on LinkedIn](https://www.linkedin.com/in/hosein-moghaddasi-6b384655/)
