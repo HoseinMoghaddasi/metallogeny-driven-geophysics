@@ -1,5 +1,7 @@
 # Metallogeny-Driven Geophysics
 
+**Zenodo Concept DOI:** [10.5281/zenodo.25279638](https://doi.org/10.5281/zenodo.25279638)
+
 **Technical articles, anonymized field case studies, and geology-first geophysical targeting frameworks** integrating metallogeny and hydrothermal alteration with 3D magnetic, IP/Resistivity, and electromagnetic interpretation to reduce dry-hole risk in mineral exploration.
 
 ## Published Issues
@@ -22,9 +24,12 @@
 With **16 years of operational mineral exploration experience** and a **geology background**, I provide remote B2B **Pre-Drill Geophysical Audits**, **Geologically Constrained 3D Inversion (SimPEG)**, and **Metallogeny-Driven Drill-Hole Targeting** for epithermal, porphyry, IOCG, and intrusion-related exploration projects worldwide.
 
 - **Email:** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
-- **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi-6b384655/)
+- **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi/)
+- **ORCID:** [0009-0008-0943-3407](https://orcid.org/0009-0008-0943-3407)
 - **GitHub Profile & Services:** [HoseinMoghaddasi](https://github.com/HoseinMoghaddasi)
 
 ## Citation
 
 To cite this repository or individual issues in academic or technical work, use the **"Cite this repository"** button in the GitHub sidebar (powered by [`CITATION.cff`](CITATION.cff)) or the BibTeX block provided in each issue.
+
+- **Zenodo Concept DOI:** [10.5281/zenodo.25279638](https://doi.org/10.5281/zenodo.25279638)
