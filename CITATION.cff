@@ -5,6 +5,7 @@ authors:
   - family-names: "Moghaddasi"
     given-names: "Hosein"
     affiliation: "JK Geoscience Partners"
+    orcid: "https://orcid.org/0009-0008-0943-3407"
 repository-code: "https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics"
 url: "https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics"
 abstract: "Technical articles, anonymized field case studies, and geophysical drill-targeting frameworks integrating metallogeny with 3D magnetic inversion (SimPEG), hydrothermal demagnetization analysis, and IP/resistivity interpretation for epithermal, porphyry, intrusion-related, and IOCG mineral exploration."
