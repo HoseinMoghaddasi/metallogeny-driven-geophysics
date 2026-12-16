@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or reference these technical articles, case studies, or geophysical targeting frameworks, please cite this repository as below."
+title: "Metallogeny-Driven Geophysics"
+authors:
+  - family-names: "Moghaddasi"
+    given-names: "Hosein"
+    affiliation: "JK Geoscience Partners"
+repository-code: "https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics"
+url: "https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics"
+abstract: "Technical articles, anonymized field case studies, and geophysical drill-targeting frameworks integrating metallogeny with 3D magnetic inversion (SimPEG), hydrothermal demagnetization analysis, and IP/resistivity interpretation for epithermal, porphyry, intrusion-related, and IOCG mineral exploration."
+keywords:
+  - exploration-geophysics
+  - mineral-exploration
+  - metallogeny
+  - hydrothermal-demagnetization
+  - porphyry-copper
+  - epithermal-gold
+  - magnetic-inversion
+  - induced-polarization
+  - drill-targeting
+date-released: 2026-12-15
