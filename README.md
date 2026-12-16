@@ -6,7 +6,7 @@
 
 | Issue | Title | Deposit & Method Focus | Read |
 | :---: | :--- | :--- | :--- |
-| **#1** | Beyond the 30 ms Red Blob: Why High IP Alone Often Leads to Barren Drilling | Epithermal / Intrusive Wall · 3D IP & Resistivity | [[Read on GitHub](issue-01-high-ip-barren-drilling/README.md) ·[ Read on LinkedIn](https://www.linkedin.com/pulse/beyond-30-ms-red-blob-why-high-ip-alone-often-leads-hosein-moghaddasi-g3wje/) |
+| **#1** | Beyond the 30 ms Red Blob: Why High IP Alone Often Leads to Barren Drilling | Epithermal / Intrusive Wall · 3D IP & Resistivity | [Read on GitHub](issue-01-high-ip-barren-drilling/README.md) · [Read on LinkedIn](https://www.linkedin.com/pulse/beyond-30-ms-red-blob-why-high-ip-alone-often-leads-hosein-moghaddasi-g3wje/) |
 | **#2** | Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie | Epithermal Au & Porphyry Cu–(Pb–Zn) · IP + Resistivity + Hydrothermal Demagnetization | [Read on GitHub](issue-02-hydrothermal-demagnetization/README.md) · [Read on LinkedIn](https://www.linkedin.com/pulse/same-ip-resistivity-zero-gold-why-demagnetization-tie-moghaddasi-4bije/) |
 | **#3** | *Upcoming:* Isolating True Hydrothermal Demagnetization (Cover Effects, Altitude Masking & Anomaly Interaction) | Potential-Field Filtering & Constrained 3D Inversion | *Coming Soon* |
 
