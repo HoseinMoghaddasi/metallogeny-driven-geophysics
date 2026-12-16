@@ -92,7 +92,7 @@ Because isolating genuine hydrothermal demagnetization involves several interact
 
 ### Missed Issue #1?
 
-Read it here: [Beyond the 30 ms Red Blob: Why High IP Alone Often Leads to Barren Drilling](https://www.linkedin.com/pulse/beyond-30-ms-red-blob-why-high-ip-alone-often-leads-hosein-moghaddasi-g3wje/)
+Read it here: [Read on GitHub](../issue-01-high-ip-barren-drilling/README.md) · [Beyond the 30 ms Red Blob: Why High IP Alone Often Leads to Barren Drilling](https://www.linkedin.com/pulse/beyond-30-ms-red-blob-why-high-ip-alone-often-leads-hosein-moghaddasi-g3wje/)
 
 ## Technical FAQ
 
