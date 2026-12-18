@@ -6,6 +6,10 @@
 **Concept DOI:** `10.5281/zenodo.25279638`  
 **Original LinkedIn Article (with Figures):** [Read on LinkedIn](https://www.linkedin.com/pulse/why-explorationists-drill-wrong-hills-when-carves-hosein-moghaddasi-hyu3e/)
 
+![Cover — Plant Site Condemnation Drilling vs. Concealed Demagnetised Basin in the Tethyan Metallogenic Belt](./_Why%20Concealed%20Hydrothermal%20Systems%20Carve%20the%20Valley1.jpg)
+
+*Cover. Integrated geophysical–geomorphological contrast between plant site condemnation drilling on fresh, magnetically resistant flanks (K24 BH37, K24 BH36) and a blind porphyry-related discovery beneath a concealed demagnetised basin and alluvial valley depression (K24 BH35, K24 BH34), Tethyan Metallogenic Belt.*
+
 ---
 
 ## Introduction
@@ -48,6 +52,14 @@ When draped over 3D satellite topography, the magnetic depression tracked the er
 
 In a second sector of the Tethyan Belt, barren granitic hills flanked an expansive, flat Quaternary alluvial pediment (**10–20 m** of gravel wash, `Qal`) offering zero surface outcrops. Ground magnetic processing (including higher-order **Poisson Wavelet, `n = 1, z = 200 m`**) delineated a broad, concealed hydrothermal demagnetisation basin directly beneath the pediment depression.
 
+![Figure 2 — Satellite Overlay of Blind Hydrothermal Demagnetisation Zone and Boreholes BH34–BH37](./Screenshot%202026-11-06%20125503.png)
+
+*Figure 2. Satellite plan-view overlay of the blind hydrothermal demagnetisation zone (porphyry-related target footprint) beneath Quaternary alluvial cover, showing drill collars BH37 (condemnation — barren), BH36 (condemnation — halo), BH35 and BH34 (porphyry-related system), and the trace of Cross-Section A–A'. Scale bar: 300 m.*
+
+![Figure 3 — Panoramic Field View of the Alluvial Pediment Masking the Concealed Basin](./1793956622517.png)
+
+*Figure 3. Field panoramic view (looking southeast) across the flat Quaternary alluvial pediment (10–20 m gravel cover, Qal) masking the bedrock. Resistant Granite (Ep) and Biotite Granite (Eb) ridges flank the concealed demagnetisation basin hosting discovery boreholes BH34–BH35.*
+
 The resulting drill program executed two high-impact tests along Cross-Section `A–A'`:
 
 | Borehole | Total Depth (TD) | Geophysical Prediction | Drilling Outcome |
@@ -58,6 +70,10 @@ The resulting drill program executed two high-impact tests along Cross-Section `
 | **BH34** | `170.6 m` | Concealed demagnetised basin (under 15 m cover) | **Blind discovery:** confirmed continuation of the concealed porphyry-related alteration and sulfide stockwork shell |
 
 This blind discovery sat entirely inside a flat topographic depression beneath 15 m of alluvial cover—unlocked by linking fluid-induced magnetite destruction with differential erosion.
+
+![Figure 4 — Integrated Geophysical-Geological Cross-Section A–A'](./1794131781014.png)
+
+*Figure 4. Integrated geophysical–geological Cross-Section A–A' across the blind porphyry-related system. Top: higher-order Poisson Wavelet profile (n = 1, z = 200 m) sliced directly from the 2D grid, delineating the hydrothermal demagnetisation basin. Bottom: geological interpretation with condemnation boreholes BH37 (TD: 100.0 m) and BH36 (TD: 100.65 m) on the barren/halo flanks, and discovery boreholes BH35 (TD: 197.3 m) and BH34 (TD: 170.6 m) intersecting the concealed porphyry-related alteration and sulfide stockwork.*
 
 ---
 
