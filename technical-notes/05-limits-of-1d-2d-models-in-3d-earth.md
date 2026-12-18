@@ -22,7 +22,10 @@ Decades ago, computers were slow and 3D inversion software barely existed. Simpl
 | :--- | :--- | :--- |
 | **1D Flat-Layer Models** | Paleochannels, dipping contacts, and lateral facies changes violate the horizontal-layer assumption—even in alluvial basins. | Smeared boundaries and incorrect depth-to-target estimates; rarely valid for hard-rock mineral targeting. |
 | **2D "Sideways Ghosts"** | Electrical current flows in 3D: a mineralized vein sitting ~60 m off-line still perturbs measurements along a 2D IP profile. | A 2D solver projects the off-line response directly underneath the survey line, generating a false drill target. |
-| **2D Oblique Property Distortion** | Crossing a finite 3D ore body at an oblique angle violates the infinite-strike 2D assumption. | Shifts apparent target depth and systematically distorts true resistivity, chargeability, and magnetic susceptibility values. |
+| **2D Oblique Property Distortion** | Crossing a finite 3D ore body at an oblique angle violates the infinite-strike 2D assumption. | Shifts apparent target depth and systematically distorts true resistivity, chargeability, and magnetic susceptibility values. | 
+
+![Conceptual 3D block diagram of the 2D off-line trap showing a phantom projected 2D anomaly beneath a survey line offset 60 m from an obliquely striking mineralized vein](../1796140807550.jpg)
+*Figure 1. Conceptual illustration of the 2D off-line trap ("sideways ghost"). Because electrical current flows in three dimensions, an obliquely striking 3D mineralized vein dipping through layered basement beneath thin alluvial cover, located 60 m off-line from a 2D survey line, still perturbs measured potentials along the profile. A 2D inversion solver projects this off-line response directly beneath the line as a phantom anomaly, leading to a barren vertical drillhole.*
 
 ---
 
@@ -31,6 +34,8 @@ Decades ago, computers were slow and 3D inversion software barely existed. Simpl
 On an international **intermediate-sulfidation epithermal gold** project, IP/resistivity data were acquired along standard 2D survey lines rather than a dedicated 3D grid. Because the survey satisfied key geometric prerequisites—adequate **line spacing**, **lateral coverage**, and **station data density**—we brought all lines into **SimPEG** for a true 3D inversion.
 
 The outcome resolved major geological ambiguities that isolated 2D sections had masked: the recovered 3D chargeability and resistivity volumes matched logged lithology, hydrothermal alteration zones, and gold assay intervals from drilling with high fidelity.
+![3D voxel model of IP chargeability in milliseconds with drillhole traces showing spatially discontinuous high-chargeability zones](../22.jpg)
+*Figure 2. Recovered 3D IP chargeability voxel model (`Chargeability_msec`, 0 to 50 msec) with drillhole traces displayed. The 3D inversion resolves spatially discontinuous, high-chargeability pods (30-50 msec; yellow to red) distributed beneath lower-chargeability background host rocks (0-20 msec; blue), highlighting subsurface heterogeneity that isolated 2D profiles cannot accurately position.*
 
 ---
 
