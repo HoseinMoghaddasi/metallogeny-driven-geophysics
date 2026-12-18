@@ -6,6 +6,10 @@
 **Original LinkedIn Article:** [Rescuing Legacy Magnetic Data: Uncovering Blind Targets Under Alluvial Cover Using Wavelet Transforms](https://www.linkedin.com/pulse/rescuing-legacy-magnetic-data-uncovering-blind-under-cover-hosein-av1be/)  
 **Video Walkthrough:** [YouTube Breakdown](https://www.youtube.com/watch?v=L1-aK1-iQcA&t=2s&pp=0gcJCf4LAYcqIYzv)
 
+![Side-by-side comparison of Geo-Response Analyzer output overlaid on legacy airborne magnetic data showing active open pits and blind targets under alluvium versus the original 7.5 km line-spacing legacy data](../1789381183666.jpg)
+
+*Cover Figure: Side-by-side comparison of the original legacy regional airborne magnetic dataset (right; 7.5 km line spacing, broad regional contours from -352 to +415) and the Geo-Response Analyzer output overlaid on the legacy grid (left), highlighting both active open-pit mine footprints and blind targets concealed beneath alluvial cover.*
+
 ---
 
 ## Executive Summary
@@ -37,6 +41,10 @@ Forward modeling illustrates why standard processing fails on coarse legacy surv
 
 Superimposing a **7.5 km line-spacing grid** over a 2 km × 2 km anomaly exposes the aliasing reality: unless a flight line passes almost directly over the center, the target falls into the empty gap between lines. Even when a line clips the outer halo, the subtle shoulder registers as a minor inflection that is easily swamped by deep crustal gradients in standard commercial smoothing filters.
 
+![Simulated Airborne TMI Anomaly contour map for a 50-million-ton blind magnetite skarn showing a compact dipole ranging from approximately -10 nT to +24 nT](../1789378293501.png)
+
+*Figure 1: Forward-modeled airborne Total Magnetic Intensity (TMI) anomaly contour map simulating a 50-million-ton blind magnetite-rich skarn at 100 m depth measured at 500 m sensor altitude. The attenuated dipole spans roughly 1.5 to 2.0 km across a 2 km x 2 km window (-1000 m to +1000 m Easting/Northing), with amplitudes ranging from approximately -10 nT (northern low) to +24 nT (southern high).*
+
 ---
 
 ## Methodology: Continuous Mexican Hat Wavelet + Analytic Signal
@@ -45,6 +53,10 @@ To avoid over-smoothing critical high-frequency edges, we applied a custom spati
 
 1. **Continuous Mexican Hat Wavelet Transform:** Acts as a scale-selective spatial band-pass operator; tuning the wavelet scale manages spatial leakage and isolates shallow, high-frequency residual anomalies from overwhelming deep regional trends.
 2. **Analytic Signal:** Centers the extracted residual energy directly over the magnetic source margins, independent of magnetization direction.
+
+![Geo_Response Analyzer v3.6 software interface displaying the loaded legacy regional magnetic grid rtp_raw saghand_50km_200m.grd and wavelet processing options](../1789393060531.jpg)
+
+*Figure 2: Geo_Response Analyzer v3.6 interface displaying the loaded archived regional magnetic grid (`rtp_raw saghand_50km_200m.grd`, 200 m cell size, displayed range -453 to +683) alongside selectable processing filters (Fractional Vertical Derivative, First-order Poisson Wavelet, Gaussian Low Pass, Mexican Hat Wavelet Response, DoG-X, and DoG-Y), tuning parameters (sigma = 2.00 cells, continuation/depth z = 1000.00 m, fractional order alpha = 0.50), and KMZ export for Google Earth validation.*
 
 | Stage / Parameter | Details | Technical Role |
 | :--- | :--- | :--- |
@@ -60,7 +72,16 @@ To avoid over-smoothing critical high-frequency edges, we applied a custom spati
 Overlaying the extracted high-frequency targets directly onto satellite imagery—without inputting any prior geological or mine-location constraints—produced two decisive outcomes:
 
 1. **Alignment with Active Open-Pit Mines:** The wavelet-derived anomalies coincided directly with several major active open-pit mines in the region. Even for a mine located between the 7.5 km flight lines, the algorithm captured the surrounding structural edges of its magnetic halo, demonstrating resilience against aliasing.
+
+![Google Earth overlay showing anomalous zones of Geo-Response Analyzer output aligned with an active recently explored open-pit mine](../1789375969446.jpg)
+
+*Figure 3: Google Earth validation overlay showing anomalous zones from the Geo-Response Analyzer output (semi-transparent contours draped over satellite imagery, scale reference 0.003) coinciding directly with an active, recently explored open-pit mine (circled in yellow).*
+
 2. **Uncovering Untouched Blind Targets:** The retrospective blind test revealed two pristine, deposit-scale anomalies completely concealed beneath thick, flat alluvial cover—targets that had been overlooked in legacy regional interpretations and represent high-priority follow-up zones.
+
+![Google Earth overlay showing untouched Geo-Response Analyzer magnetic anomalies completely hidden beneath thick alluvial cover](../1789375919536.jpg)
+
+*Figure 4: Google Earth validation overlay highlighting untouched high-frequency anomalies extracted from the legacy airborne magnetic dataset that are completely hidden beneath thick, flat alluvial cover.*
 
 ---
 
