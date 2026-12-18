@@ -8,6 +8,11 @@
 
 ---
 
+![UAV Altitude in Gold Exploration — 20 m vs. 100 m Survey Clearance Comparison](../682bb1f7-00b5-4d9a-9e1f-f85d197f36e0.webp)
+
+*Cover Figure: Conceptual comparison of UAV magnetic survey clearance in gold exploration—20 m high-resolution flight resolves two parallel negative linear anomalies over thin demagnetized quartz vein targets, whereas 100 m clearance blends them into a single broad anomaly masked by the regional background.*
+
+
 ## Introduction: A Recurring Question from Exploration Teams
 
 Ever since drone (UAV) magnetics began transforming mineral exploration, project geologists, exploration managers, and mine owners have repeatedly asked one practical question:
@@ -46,6 +51,11 @@ To quantify how altitude affects narrow demagnetized corridors, a 3D block model
 
 In this system, economic gold does not sit inside the large magnetic intrusions (`+ + +`)—it resides in the narrow **30-meter-wide bleached alteration corridors (`× × ×`)**.
 
+![Figure 1 — 3D Perspective Geological Block Model and 2D Cross-Section](../Untitled.jpg)
+
+*Figure 1: (a) 3D perspective geological block model (18,000 active mesh cells; X: −1000 to +1000 m, Z: 0 to −400 m) and (b) extended 2D geological cross-section showing the andesite host rock (κ = 0.020 SI), two deep-rooted 200 m granodiorite intrusions (κ = 0.060 SI), and four narrow 30 m prospective Au–Cu hydrothermal demagnetization halos (κ = 0.004 SI).*
+
+
 ---
 
 ## Step 2: What Altitude Does to the Signal (3D Forward Modeling Results)
@@ -62,6 +72,11 @@ Forward magnetic responses (RTP `ΔT` and First Vertical Derivative `1VD`) were 
 
 At **100 m**, high-altitude upward smoothing merges the two closely spaced central alteration zones into a single indistinct trough, and the 1VD response collapses to roughly **±1.5 nT/m**—indistinguishable from flight noise, bird swing, or diurnal residuals in real operations.
 
+![Figure 2 — Multi-Altitude RTP Magnetic and First Vertical Derivative (1VD) Profiles](../Picture1.png)
+
+*Figure 2: Multi-altitude reduced-to-pole (RTP ΔT) and first vertical derivative (1VD, ∂T/∂z) forward magnetic profiles across the 2,000 m extended model for Ground (h = 3 m), Low-Altitude UAV (h = 20 m), and High-Altitude UAV / Airborne (h = 100 m) clearances, including a zoomed 1VD inset comparing the 20 m and 100 m responses against the typical ±1.5 nT/m survey noise floor.*
+
+
 ---
 
 ## Step 3: Map-View Reality — Where Do You Spot the Drill Collars?
@@ -70,6 +85,11 @@ Exploration teams plan drill collars on 2D plan-view maps, not isolated profiles
 
 - **At 3 m and 20 m Clearances:** All four demagnetized corridors (`× × ×`) stand out as sharply bounded structural breaks wrapping around the intrusions, allowing confident strike tracing and drill-rig positioning.
 - **At 100 m Clearance:** The intrusive stocks remain recognizable, but the individual 30 m alteration tracks blur into diffuse anomalies—making it alarmingly easy to step out too far and drill barren wall rock.
+
+![Figure 3 — Six-Panel Comparative Plan-View RTP TMI and 1VD Maps](../Picture3.png)
+
+*Figure 3: Six-panel comparative plan-view RTP TMI (a–c) and 1VD (d–f) maps with structural contours over the 30 m Au (±Ag ±Cu) alteration halos at Ground (3 m), Low-Altitude UAV (20 m), and High-Altitude UAV / Airborne (100 m) clearances, illustrating how all four corridors remain resolved at 3 m and 20 m but merge into the noise floor at 100 m.*
+
 
 ---
 
