@@ -19,7 +19,7 @@
 | **#1** | From Magnetic Lows to Tin Exploration: 3 Contradictions on a Regional Map, 1 Overlooked Tin Belt | Reduced S-Type Sn–W Granitoids · Regional Geology + Aeromagnetic TMI + Redox Petrology | [Read on GitHub](technical-notes/01-from-magnetic-lows-to-tin-exploration.md) · [View on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7530533113765150720/) |
 | **#2** | UAV Altitude in Gold & Base Metal Exploration: How Flight Height Controls What You See—and What You Miss | Hydrothermal Demagnetization (30 m Corridors) · 3D Forward Modeling (3 m / 20 m / 100 m) & Wavelets | [Read on GitHub](technical-notes/02-uav-flight-altitude-magnetic-targeting.md) · [Read on LinkedIn](https://www.linkedin.com/pulse/uav-altitude-gold-base-metal-exploration-how-flight-what-moghaddasi-aay7e/) |
 | **#3** | A Precision Ground Magnetic Workflow for Epithermal Gold (LS & IS) in Igneous Terranes | LS/IS Epithermal Gold · Ground Magnetics (AS + Tilt Angle), Boundary Conditions & Sedimentary Decoys | [Read on GitHub](technical-notes/03-epithermal-gold-ground-magnetic-workflow.md) · [View on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7522925008990658560/) |
-
+| **#4** | Why Explorationists Drill the Wrong Hills: When Hydrothermal Demagnetisation Carves the Valleys | Porphyry & Epithermal Under Cover · Ground Magnetics (Poisson Wavelet Tilt) + Structural Geomorphology | [Read on GitHub](technical-notes/04-hydrothermal-demagnetisation-carves-valleys.md) · [Read on LinkedIn](https://www.linkedin.com/pulse/why-explorationists-drill-wrong-hills-when-carves-hosein-moghaddasi-hyu3e/) |
 
 ## Core Technical Focus Areas
 
