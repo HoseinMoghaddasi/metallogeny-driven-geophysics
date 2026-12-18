@@ -12,6 +12,13 @@
 | **#2** | Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie | Epithermal Au & Porphyry Cu–(Pb–Zn) · IP + Resistivity + Hydrothermal Demagnetization | [Read on GitHub](issue-02-hydrothermal-demagnetization/README.md) · [Read on LinkedIn](https://www.linkedin.com/pulse/same-ip-resistivity-zero-gold-why-demagnetization-tie-moghaddasi-4bije/) |
 | **#3** | *Upcoming:* Isolating True Hydrothermal Demagnetization (Cover Effects, Altitude Masking & Anomaly Interaction) | Potential-Field Filtering & Constrained 3D Inversion | *Coming Soon* |
 
+## Technical Notes & Field Case Studies
+
+| Note | Title | Deposit & Method Focus | Read |
+| :--- | :--- | :--- | :--- |
+| **#1** | From Magnetic Lows to Tin Exploration: 3 Contradictions on a Regional Map, 1 Overlooked Tin Belt | Reduced S-Type Sn–W Granitoids · Regional Geology + Aeromagnetic TMI + Redox Petrology | [Read on GitHub](technical-notes/01-from-magnetic-lows-to-tin-exploration.md) · [View on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7530533113765150720/) |
+
+
 ## Core Technical Focus Areas
 
 - **Epithermal Gold (LS/IS) Targeting:** Separating mineralized silicified feeders and conductive argillic/phyllic corridors from barren resistive intrusions and peripheral pyrite halos.
