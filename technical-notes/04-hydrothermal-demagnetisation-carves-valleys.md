@@ -46,6 +46,10 @@ In the first project area, high-resolution ground magnetic processing (**Tilt De
 
 When draped over 3D satellite topography, the magnetic depression tracked the erosional drainage axis with striking precision. Subsequent diamond drilling intersected a pervasive porphyry alteration envelope (**~0.15% Cu**). Although this intrusive phase was sub-economic and later shelved, the structural physics was decisively confirmed: hydrothermally softened rock had dictated landscape erosion.
 
+![Figure 1 — 3D Perspective View (Google Earth Overlay) of the Hydrothermal Demagnetisation Trough and Resistant Flanks](../image%20(1).jpg)
+
+*Figure 1. 3D perspective view (Google Earth overlay): ground magnetic Tilt Derivative (Continuous Poisson Wavelet, Order 1, z = 250 m) draped over terrain. The hydrothermal demagnetisation corridor (blue trough, drill-tested ~0.15% Cu porphyry footprint) strictly aligns with the erosional valley flanked by resistant hornfelsic ridges.*
+
 ---
 
 ## Case 2: Plant Site Condemnation vs. Drill-Confirmed Blind Discovery
