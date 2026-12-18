@@ -27,6 +27,10 @@ When running this workflow over narrow Low-Sulfidation (LS) and Intermediate-Sul
 
 > **Critical Diagnostic:** Relying on a magnetic low or TDR alone can easily highlight barren structures or non-mineralized sedimentary cover (e.g., marl/shale basins). Pairing AS + TDR with geological context separates **true gold-bearing demagnetized corridors** (confirmed by trenching and traceable under thin alluvial cover) from **non-mineralized sedimentary "fake" anomalies**.
 
+![Field Tilt Angle (TDR, in radians) map](../33.jpg)
+
+*Figure 1. Field Tilt Angle (TDR, in radians) map separating genuine gold-bearing hydrothermally demagnetized zones (confirmed by trenching and traced beneath thin alluvial cover) from non-mineralized marl/shale sedimentary cover ("fake anomaly").*
+
 ---
 
 ## The 4 Essential Field Boundary Conditions
